@@ -1,0 +1,7 @@
+{
+  "run_id": "5b9f3f49754840b986c0fe5694e9843b",
+  "run_name": "rf_200_depth10",
+  "accuracy": 0.8675,
+  "recall": 0.4373,
+  "f1": 0.5733
+}

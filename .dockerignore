@@ -1,0 +1,9 @@
+venv/
+.git/
+.github/
+mlruns/
+mlflow.db
+__pycache__/
+.pytest_cache/
+churn.csv
+test_*.py
