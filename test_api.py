@@ -5,6 +5,9 @@ from fastapi.testclient import TestClient
 from api import app
 
 client = TestClient(app)
+# Seuils minimaux fixés par l'équipe : un modèle en dessous ne doit pas être déployé
+MIN_ACCURACY = 0.80
+MIN_F1 = 0.95
 
 # Un client valide, utilisé comme base par plusieurs tests
 VALID = {
